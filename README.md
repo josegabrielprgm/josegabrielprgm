@@ -1,147 +1,99 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Jos%C3%A9%20Gabriel%20Pereira%20da%20Silva&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20%7C%20Spring%20%7C%20Angular%20Developer&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2E9EF7&height=200&section=header&text=Jos%C3%A9%20Gabriel%20Pereira%20da%20Silva&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%7C%20Java%2C%20Spring%20e%20Angular&descAlignY=58&descSize=18" width="100%" alt="José Gabriel Pereira da Silva, Desenvolvedor Full Stack" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2E9EF7&center=true&vCenter=true&width=650&lines=Java+%2B+Spring+Developer+%F0%9F%9A%80;Full+Stack+com+Angular+%2B+PrimeNG;Oracle+%2F+MySQL+%2F+Hibernate;Sempre+aprendendo+algo+novo!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2E9EF7&center=true&vCenter=true&width=650&lines=Java+%2B+Spring+Boot+no+back-end;Angular+%2B+PrimeNG+no+front-end;Oracle+%2F+MySQL+%2F+Hibernate;Sempre+aprendendo+algo+novo!" alt="Java, Spring Boot, Angular, PrimeNG, Oracle, MySQL e Hibernate" />
 
 <br/>
 
-<a href="mailto:josegabrielprgm@email.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/josegabrielprgm" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=josegabrielprgm&label=Profile%20Views&color=2E9EF7&style=for-the-badge" alt="Profile Views" />
+<a href="mailto:josegabrielprgm@email.com"><img src="https://img.shields.io/badge/Email-2E9EF7?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/josegabrielprgm?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-100000?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
+<img src="https://komarev.com/ghpvc/?username=josegabrielprgm&label=Visitas&color=2E9EF7&style=for-the-badge" alt="Visitas ao perfil" />
 
 </div>
 
----
+## 💫 Sobre mim
 
-## 💫 Sobre Mim
+Sou estagiário em desenvolvimento de software na **LJR** desde novembro de 2025. Trabalho com **Java** no back-end e **Angular** no front-end, e uso projetos próprios para praticar o que aprendo.
 
 ```yaml
-desenvolvedor:
-  nome: "José Gabriel Pereira da Silva"
-  foco: [Java, Spring, Angular, Full Stack]
-  paixao: "transformar ideias em sistemas funcionais"
-  filosofia: "código limpo > código rápido, mas gosto dos dois"
-  status: "sempre_estudando: true"
+nome: José Gabriel Pereira da Silva
+cargo: Estagiário em Desenvolvimento de Software @ LJR
+foco: [Java, Spring, Jakarta EE, Angular]
+filosofia: "código limpo > código rápido, mas gosto dos dois"
+idiomas_estudando: [inglês, japonês]
+fora_do_codigo: violão
+sempre_estudando: true
 ```
 
-- 💻 Desenvolvedor focado em **Java**, **Spring** e aplicações **Full Stack** com **Angular**
-- 🧠 Sempre estudando algo novo, sempre construindo algo útil
-- 🤝 Aberto a colaborações e trocas de conhecimento
+🤝 Aberto a colaborações e trocas de conhecimento.
 
----
-
-## 🔥 Stack Completa
+## 🔥 Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,angular,oracle,mysql,tomcat,delphi&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,angular,ts,mysql,git,github&theme=dark&perline=8" alt="Java, Spring, Hibernate, Angular, TypeScript, MySQL, Git e GitHub" />
 </div>
 
 <br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
-  <img src="https://img.shields.io/badge/JPA-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/PrimeNG-00ADEF?style=for-the-badge&logo=angular&logoColor=white" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/WildFly-2B2B2B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Delphi-E62431?style=for-the-badge&logo=delphi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe_Flex-FF0000?style=for-the-badge&logo=adobe&logoColor=white" />
-  <img src="https://img.shields.io/badge/BlazeDS-660066?style=for-the-badge&logo=adobe&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java_Swing-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-</p>
+| Área | Tecnologias |
+| --- | --- |
+| **Back-end** | Java, Spring Boot, Jakarta EE, JPA / Hibernate, APIs REST |
+| **Front-end** | Angular, TypeScript, PrimeNG |
+| **Mobile** | Capacitor (Android) |
+| **Banco de dados** | Oracle, MySQL |
+| **Servidores** | WildFly, Apache Tomcat |
+| **Desktop e legado** | Java Swing, Delphi, Adobe Flex, BlazeDS |
 
----
-
-## 🧠 Atualmente Estudando
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Jakarta_EE-3572A5?style=flat-square&logo=eclipseide&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arquitetura_de_Software-4B32C3?style=flat-square" />
-  <img src="https://img.shields.io/badge/APIs_REST-25D366?style=flat-square" />
-</p>
-
-```mermaid
-graph LR
-    A[Java] --> B[Spring / Spring Boot]
-    B --> C[Hibernate / JPA]
-    C --> D[Oracle / MySQL]
-    D --> E[APIs REST]
-    E --> F[Angular + PrimeNG]
-    F --> G[Arquitetura de Software]
-
-    style A fill:#ED8B00,color:#fff
-    style B fill:#6DB33F,color:#fff
-    style C fill:#59666C,color:#fff
-    style D fill:#F80000,color:#fff
-    style E fill:#25D366,color:#fff
-    style F fill:#DD0031,color:#fff
-    style G fill:#4B32C3,color:#fff
-```
-
----
-
-## 🚓 Projetos em Destaque
+## 🚀 Projetos em destaque
 
 <table>
   <tr>
-    <td width="33%">
-      <h4>🚗 <a href="https://github.com/josegabrielprgm/cad-prod-spring-angular">cad_prod</a></h4>
-      <p>Sistema desenvolvido para fins de estudos.</p>
-      <p><code>Java</code> · <code>Spring-boot</code></p>
+    <td width="50%" valign="top">
+      <h4>🚗 <a href="https://github.com/josegabrielprgm/CadColecionadores">CadColecionadores</a></h4>
+      <p>Sistema full stack para gerenciar colecionadores e seus carros, com API REST e arquitetura em camadas.</p>
+      <p><code>Java 21</code> · <code>Jakarta EE</code> · <code>WildFly</code> · <code>Angular</code> · <code>PrimeNG</code> · <code>MySQL</code></p>
     </td>
-    <td width="33%">
+    <td width="50%" valign="top">
+      <h4>📦 <a href="https://github.com/josegabrielprgm/cad-prod-spring-angular">cad-prod-spring-angular</a></h4>
+      <p>Cadastro de produtos com login, com o back-end e o front-end no mesmo repositório.</p>
+      <p><code>Java</code> · <code>Spring Boot</code> · <code>Angular</code> · <code>TypeScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🖥️ <a href="https://github.com/josegabrielprgm/CarCollectionManager">CarCollectionManager</a></h4>
-      <p>Aplicação desktop para gerenciamento de colecionadores e veículos.</p>
-      <p><code>Java</code> · <code>Swing</code> · <code>JPA</code></p>
+      <p>Aplicação desktop para cadastrar, alterar e excluir colecionadores e veículos.</p>
+      <p><code>Java</code> · <code>Swing</code> · <code>JPA / Hibernate</code> · <code>MySQL</code></p>
     </td>
-    <td width="33%">
-      <h4>👥 <a href="https://github.com/josegabrielprgm/PedidoPro">PedidoPro</a></h4>
-        <p>Sistema de gerenciamento de pedidos desenvolvido com Java e Spring Boot. Possui clientes, produtos, categorias e pedidos, utilizando REST API, JPA/Hibernate, MySQL, DTOs, Mappers, validações e arquitetura em camadas. Projeto desenvolvido com foco em boas práticas e regras de negócio.</p>
-      <p><code>Java</code> · <code>JPA</code> · <code>MySQL</code></p>
+    <td width="50%" valign="top">
+      <h4>🕹️ <a href="https://github.com/josegabrielprgm/CadColFlex">CadColFlex</a></h4>
+      <p>O mesmo domínio de colecionadores e veículos em Flex, com comunicação entre front-end e back-end via BlazeDS.</p>
+      <p><code>Java</code> · <code>Adobe Flex</code> · <code>BlazeDS</code> · <code>JPA / Hibernate</code></p>
     </td>
   </tr>
 </table>
 
+### 🛠️ Outros projetos
 
----
+- **PedidoPro**: gerenciamento de clientes, produtos, categorias e pedidos, com DTOs, validações e arquitetura em camadas. `Java` `Spring Boot` `JPA` `MySQL`
+- **Volta Pet**: app para ajudar a encontrar pets perdidos, com imagens, localização e notificações. `Angular` `Capacitor` `Spring Boot` `MySQL`
+- **Finora**: controle financeiro pessoal com login, meu projeto para praticar autenticação e segurança.
 
-## 📊 Estatísticas do GitHub
+## 🧠 Estudando agora
+
+- **Segurança:** autenticação e Spring Security
+- **Arquitetura de software** e boas práticas em APIs REST
+- **Jakarta EE**
+- **Git e GitHub** no fluxo com branches
+
+## 📊 GitHub
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=josegabrielprgm&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=josegabrielprgm&layout=compact&theme=tokyonight&hide_border=true" width="35%" />
-
-<img src="https://streak-stats.demolab.com?user=josegabrielprgm&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="70%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=josegabrielprgm&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="90%"/>
-
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=josegabrielprgm&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
 </div>
 
-
----
-
-## ⚡ Fun Fact
+## ⚡ Fun fact
 
 ```java
 public class Dev {
@@ -156,8 +108,4 @@ public class Dev {
 }
 ```
 
-<div align="center">
-<i>"while(alive) { code(); learn(); improve(); }"</i>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2E9EF7&height=120&section=footer" width="100%" alt="" />
