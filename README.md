@@ -21,8 +21,8 @@ nome: José Gabriel Pereira da Silva
 cargo: Estagiário em Desenvolvimento de Software @ LJR
 foco: [Java, Spring, Jakarta EE, Angular]
 filosofia: "código limpo > código rápido, mas gosto dos dois"
-idiomas_estudando: [inglês, japonês]
-fora_do_codigo: violão
+idiomas_estudando: [inglês]
+
 sempre_estudando: true
 ```
 
